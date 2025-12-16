@@ -57,7 +57,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 body{
     background: rgb(0, 0, 0);
-    background-image: url("https://i.pinimg.com/736x/4b/fd/a4/4bfda4340076504834e638552fa4a113.jpg");
+    background-image: url("dots.jpg");
     margin: 0;
     padding: 0;
     background-repeat: repeat-x;
