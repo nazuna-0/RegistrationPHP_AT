@@ -49,7 +49,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <title>Registration Form</title>
 <link href="https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
 <style>
-/* Paste your CSS here */
+
 *{
     font-family: "Science Gothic", sans-serif;
     box-sizing: border-box;
@@ -115,7 +115,7 @@ body{
 }
 
 .success{
-    color: green;
+    color: springgreen;
     font-size: 14px;
     text-align: center;
     margin-bottom: 15px;
